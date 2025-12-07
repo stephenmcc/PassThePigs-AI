@@ -1,0 +1,17 @@
+#include "Player.h"
+
+Player::Player(const std::string &name) {
+    this->name = name;
+}
+
+std::string Player::getName() const {
+    return name;
+}
+
+int Player::getScore() {
+    return score;
+}
+
+void Player::setScore(int score) {
+    this->score = score;
+}
