@@ -1,0 +1,19 @@
+# Build artifacts
+cmake-build-*/
+*.o
+*.a
+*.so
+*.dll
+*.exe
+
+# CLion specific files
+.idea/workspace.xml
+.idea/user-settings.xml
+.idea/vcs.xml
+.idea/dictionaries/
+.idea/shelf/
+
+# Other common ignored files
+*.log
+*.swp
+*.bak
